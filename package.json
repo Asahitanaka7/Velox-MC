@@ -1,0 +1,21 @@
+{
+  "name": "velox-mc-website",
+  "version": "1.0.0",
+  "description": "Velox MC - Premium Minecraft Server Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "db:init": "node db-init.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^4.22.2",
+    "express-rate-limit": "^8.6.1",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "minecraft-server-util": "^5.4.4",
+    "pg": "^8.22.0",
+    "uuid": "^14.0.1"
+  }
+}
